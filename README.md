@@ -1,5 +1,7 @@
 # Active Directory Home Lab
 
+> **Also in this repo:** [Windows Server 2022 Group Policy lab](Windows-Server-GPO-Lab) - OU and security group design, domain password and lockout policy, department GPOs with security filtering, removable storage control, logon script and client-side verification.
+
 A hands-on Windows domain built from scratch in VMware Workstation: a Windows Server machine promoted to a domain controller for a new `Amr.local` forest, plus a Windows 10 client joined to the domain. Organizational units, security groups, and user accounts are managed in Active Directory Users and Computers, and every stage is verified from both machines.
 
 ## Lab environment
